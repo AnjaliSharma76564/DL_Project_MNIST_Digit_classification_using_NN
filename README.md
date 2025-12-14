@@ -35,11 +35,27 @@ Open the notebook file and run the cells sequentially
 
 ## Requirements
 numpy  
-pandas  
+Used for numerical computations  
+
 matplotlib  
-tensorflow  
-keras  
-jupyter  
+Used for data visualization  
+
+seaborn  
+Used for statistical plots  
+
+opencv python  
+Used for image processing  
+
+Pillow  
+Used for image handling  
+
+tensorflow and keras  
+Used for building and training the neural network  
+
+google colab  
+Used as the development environment  
+
+
 
 ## Results
 The trained neural network achieves good accuracy on the MNIST test dataset and correctly predicts handwritten digits  
