@@ -47,5 +47,4 @@ The trained neural network achieves good accuracy on the MNIST test dataset and 
 ## Notes
 The MNIST dataset is loaded directly using the TensorFlow Keras datasets module  
 
-## License
-MIT License
+
